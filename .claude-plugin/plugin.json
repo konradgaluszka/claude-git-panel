@@ -1,0 +1,6 @@
+{
+  "name": "git-panel",
+  "version": "0.1.0",
+  "description": "IntelliJ-style Git pane: log with single and combined commit diffs, branches, tags, staged and unstaged changes, fetch, pull and push with a preview.",
+  "types": "./types/index.d.ts"
+}

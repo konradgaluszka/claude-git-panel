@@ -1,0 +1,5 @@
+{
+  "name": "claude-git-panel",
+  "owner": { "name": "konradgaluszka" },
+  "plugins": [{ "name": "git-panel", "source": "./" }]
+}
